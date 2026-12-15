@@ -1,300 +1,337 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="description"
-        content="Apologies for the delay in update, due to a heavy workload. I will complete the update before January 9th, 2024.">
+  <meta name="description" content="Project page for 1000 FPS HDR Video with a Spike-RGB Hybrid Camera, CVPR 2023.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>1000 FPS HDR video with a Spike-RGB Hybrid Camera (Apologies for the delay in update, due to a heavy workload. I will complete the update before January 9th, 2024.) </title>
+  <title>1000 FPS HDR Video with a Spike-RGB Hybrid Camera</title>
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-
     gtag('config', 'G-PYVRSFMDRL');
   </script>
 
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-        rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
   <link rel="icon" href="./static/images/favicon.svg">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
+  <script defer src="./static/js/index.js"></script>
 </head>
 <body>
 
+  <nav class="site-nav" aria-label="Page navigation">
+    <div class="container is-max-desktop nav-inner">
+      <a class="nav-brand" href="#top">1000FPS-HDR</a>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#method">Method</a>
+        <a href="#capture">Capture</a>
+        <a href="#results">Results</a>
+        <a href="#BibTeX">Cite</a>
+      </div>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
 
+  <header class="site-hero" id="top">
+    <div class="container is-max-desktop hero-inner">
+      <span class="venue-pill">CVPR 2023 &nbsp;·&nbsp; Peking University</span>
+      <h1 class="hero-title">1000 FPS HDR Video<br>with a Spike-RGB Hybrid Camera</h1>
+      <p class="hero-subtitle">
+        Reconstructing high-frame-rate, high-dynamic-range color video by fusing spike trains with alternating-exposure RGB frames.
+      </p>
 
+      <div class="author-line">
+        <a href="https://changyakun.github.io/">Yakun Chang</a><span>,</span>
+        <a href="https://fourson.github.io/">Chu Zhou</a><span>,</span>
+        <a href="https://yuchen-hong.github.io/">Yuchen Hong</a><span>,</span>
+        <span>Liwen Hu</span><span>,</span>
+        <span>Chao Xu</span><span>,</span>
+        <span>Tiejun Huang</span><span>,</span>
+        <a href="https://camera.pku.edu.cn/People.htm">Boxin Shi</a>
+      </div>
+      <p class="affiliation-line">
+        School of Computer Science, Peking University &nbsp;·&nbsp; School of Intelligence Science and Technology, Peking University
+      </p>
 
-<section class="hero">
-  <div class="hero-body">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered">
-        <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title">1000 FPS HDR Video with a Spike-RGB Hybrid Camera</h1>
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              <a href="https://changyakun.github.io/">Yakun Chang,</span>
-            <span class="author-block">
-              <a href="https://fourson.github.io/">Chu Zhou,</span>
-            <span class="author-block">
-              <a href="https://yuchen-hong.github.io/">Yuchen Hong,
-            </span>
-            <span class="author-block">
-              Liwen Hu,
-            </span>
-            <span class="author-block">
-              Chao Xu,
-            </span>
-            <span class="author-block">
-              Tiejun Huang,
-            </span>
-            <span class="author-block">
-              <a href="https://camera.pku.edu.cn/People.htm">Boxin Shi,
-            </span>
-            </span>
+      <div class="hero-actions">
+        <a class="action-btn primary" href="https://openaccess.thecvf.com/content/CVPR2023/html/Chang_1000_FPS_HDR_Video_With_a_Spike-RGB_Hybrid_Camera_CVPR_2023_paper.html" target="_blank" rel="noopener">
+          <i class="fas fa-file-pdf"></i><span>Paper</span>
+        </a>
+        <a class="action-btn" href="https://www.youtube.com/watch?v=b5Ooso-48aI" target="_blank" rel="noopener">
+          <i class="fab fa-youtube"></i><span>Video</span>
+        </a>
+        <a class="action-btn" href="#method"><i class="fas fa-layer-group"></i><span>Method</span></a>
+        <a class="action-btn" href="#BibTeX"><i class="fas fa-quote-right"></i><span>BibTeX</span></a>
+      </div>
+
+      <div class="hero-metrics" aria-label="Key system specifications">
+        <div class="metric"><strong>20,000</strong><span>Hz spike sampling</span></div>
+        <div class="metric"><strong>60</strong><span>FPS RGB capture</span></div>
+        <div class="metric"><strong>1000</strong><span>FPS HDR output</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section teaser-section">
+      <div class="container is-max-desktop teaser-grid">
+        <div class="teaser-copy">
+          <p class="kicker">The challenge</p>
+          <h2 class="section-title">Fast motion, high dynamic range, reliable color.</h2>
+          <p class="section-lede">
+            Conventional frame-based cameras face a trade-off: shorter exposures avoid motion blur but amplify noise, while longer exposures preserve brightness but smear fast-moving objects. Alternating exposures improve dynamic range, yet the missing interval time limits the achievable frame rate.
+          </p>
+          <ul class="feature-list">
+            <li><i class="fas fa-check"></i><span>Spike camera encodes microsecond-level motion and HDR intensity.</span></li>
+            <li><i class="fas fa-check"></i><span>Alternating-exposure RGB frames provide trustworthy color appearance.</span></li>
+            <li><i class="fas fa-check"></i><span>A three-stage fusion pipeline turns the two signals into 1000 FPS HDR color video.</span></li>
+          </ul>
+        </div>
+        <div class="video-frame">
+          <video autoplay muted loop playsinline preload="metadata">
+            <source src="./static/videos/11月19日 (1).mp4" type="video/mp4">
+          </video>
+          <span class="video-caption">Reconstructed HFR HDR sequence</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section overview-section" id="overview">
+      <div class="container is-max-desktop">
+        <div class="section-heading">
+          <p class="kicker">01 / Overview</p>
+          <h2 class="section-title">Why a spike–RGB hybrid camera?</h2>
+        </div>
+        <div class="overview-grid">
+          <div class="prose">
+            <p>
+              Neuromorphic spiking cameras sample radiance changes at the microsecond level and observe high dynamic range scenes, but they do not record color. RGB cameras, in contrast, capture color but must trade exposure time against noise, blur, and frame rate.
+            </p>
+            <p>
+              We combine the two sensors with a beam splitter. The RGB camera operates at 60 FPS with short, middle, and long exposures (<em>t<sub>s</sub></em>, <em>4t<sub>s</sub></em>, <em>12t<sub>s</sub></em>), while the spiking camera samples at 20,000 Hz. Spike-derived motion and intensity cues then guide deblurring, color restoration, and temporal interpolation.
+            </p>
+            <p>
+              The resulting framework recovers time-consistent 1000 FPS HDR color videos that outperform HDR video reconstruction baselines and commercial slow-motion cameras on both synthetic and real-world scenes.
+            </p>
+          </div>
+          <figure class="figure-card">
+            <img src="./static/images/fig1_setup.jpg" alt="Spike-RGB hybrid camera setup and alternating exposure timeline">
+            <figcaption>
+              Figure 1. Hybrid capture: alternating-exposure RGB frames at 60 FPS and spike trains at 20,000 Hz are fused into 1000 FPS HDR video.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section method-section" id="method">
+      <div class="container is-max-desktop">
+        <div class="section-heading">
+          <p class="kicker">02 / Method</p>
+          <h2 class="section-title">Three stages, one temporal constraint</h2>
+          <p class="section-lede">
+            The pipeline uses spike signals as a dense motion prior while preserving the reliable color of alternating-exposure RGB frames.
+          </p>
+        </div>
+
+        <div class="method-grid">
+          <div class="method-steps">
+            <article class="step-card">
+              <span class="step-num">01</span>
+              <div class="step-body">
+                <h3>Spike preprocessing</h3>
+                <p>Estimate optical flow with SC-Flow and reconstruct spike frames from the high-rate spike trains. Adjacent frames are flow-warped and super-resolved in feature space to suppress noise and raise spatial resolution.</p>
+                <div class="tag-row"><span>SC-Flow</span><span>Spike frames</span><span>Feature SR</span></div>
+              </div>
+            </article>
+
+            <article class="step-card">
+              <span class="step-num">02</span>
+              <div class="step-body">
+                <h3>RGB frame processing</h3>
+                <p>Linear mapping unifies the brightness of short, middle, and long exposures. Spike-guided deblurring then recovers sharp color frames, borrowing valid color from the nearest short-exposure frame in clipped regions.</p>
+                <div class="tag-row"><span>Linear mapping</span><span>SG-deblur</span><span>Color recovery</span></div>
+              </div>
+            </article>
+
+            <article class="step-card">
+              <span class="step-num">03</span>
+              <div class="step-body">
+                <h3>Merging into HFR video</h3>
+                <p>Spike-guided interpolation fills the RGB interval time, and a CNN-RNN merging module accumulates previous states to produce temporally consistent HDR color frames at 1000 FPS.</p>
+                <div class="tag-row"><span>SG-interpolation</span><span>CNN-RNN</span><span>Temporal consistency</span></div>
+              </div>
+            </article>
           </div>
 
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">Peking University</span>
-            
-          </div>
+          <figure class="method-figure">
+            <img src="./static/images/pipline.jpg" alt="Three-stage reconstruction pipeline">
+            <figcaption>
+              Figure 2. Overview of the reconstruction pipeline: spike preprocessing, RGB frame processing, and merging into HFR HDR video. Panels (b) and (c) detail SG-deblur and SG-interpolation.
+            </figcaption>
+          </figure>
+        </div>
 
-          <div class="column has-text-centered">
-            <div class="publication-links">
-              <!-- PDF Link. -->
-              <span class="link-block">
-                <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Chang_1000_FPS_HDR_Video_With_a_Spike-RGB_Hybrid_Camera_CVPR_2023_paper.html"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
-                  </span>
-                  <span>Paper</span>
-                </a>
-              </span>
-                </a>
-              </span>
-              <!-- Video Link. -->
-              <span class="link-block">
-                <a href="https://www.youtube.com/embed/watch?v=b5Ooso-48aI&t=164s"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="fab fa-youtube"></i>
-                  </span>
-                  <span>Video</span>
-                </a>
-              </span>
-              <!-- Dataset Link. -->
-              <span class="link-block">
-                <a href="........."
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="far fa-images"></i>
-                  </span>
-                  <span>Data</span>
-                  </a>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <span class="detail-icon"><i class="fas fa-bolt"></i></span>
+            <h4>Spike-guided deblur</h4>
+            <p>Middle- and long-exposure images are decomposed into sharp latent frames using spike frames and flow-warped short-exposure color, including overexposed regions.</p>
+          </article>
+          <article class="detail-card">
+            <span class="detail-icon"><i class="fas fa-clock"></i></span>
+            <h4>Spike-guided interpolation</h4>
+            <p>Two nearest recovered RGB frames are queried around each spike frame and warped by spike-based flow to fill the missing interval time.</p>
+          </article>
+          <article class="detail-card">
+            <span class="detail-icon"><i class="fas fa-layer-group"></i></span>
+            <h4>CNN-RNN merging</h4>
+            <p>Three encoders extract features from spike frames, interpolated RGB frames, and the previous output; ConvLSTM layers propagate temporal states across the sequence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section capture-section" id="capture">
+      <div class="container is-max-desktop">
+        <div class="section-heading">
+          <p class="kicker">03 / Capture &amp; benchmark</p>
+          <h2 class="section-title">A custom Spike-RGB imaging system</h2>
+        </div>
+
+        <div class="capture-grid">
+          <figure class="figure-card">
+            <img src="./static/images/fig6_prototype.jpg" alt="Spike-RGB hybrid camera prototype">
+            <figcaption>Figure 6. The prototype: an alternating-exposure RGB camera and a spiking camera share the scene through a beam splitter.</figcaption>
+          </figure>
+          <div class="capture-copy">
+            <p>
+              The prototype pairs a Basler acA800-510uc RGB camera with a spiking camera. Geometric calibration and time synchronization align the two modalities. The benchmark contains 300 synthetic sequences and 20 real-world groups, covering full-synthetic, real-synthetic, and real-captured scenes.
+            </p>
+            <div class="stat-grid">
+              <div class="stat"><strong>300</strong><span>synthetic sequences</span></div>
+              <div class="stat"><strong>20</strong><span>real-world groups</span></div>
+              <div class="stat"><strong>0.1 s</strong><span>sequence duration</span></div>
             </div>
-
           </div>
         </div>
+
+        <figure class="figure-card figure-wide">
+          <img src="./static/images/fig5_dataset.jpg" alt="Examples from the Spike-RGB benchmark">
+          <figcaption>Figure 5. Example short, middle, and long exposure RGB frames with corresponding spike signals across the three benchmark subsets.</figcaption>
+        </figure>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <video id="teaser" autoplay muted loop playsinline height="100%">
-        <source src="./static/videos/33_4.mp4.mp4"
-                type="video/mp4">
-      </video>
-      <h2 class="subtitle has-text-centered">
-        <span class="dnerf">We reconstruct high frame rate color HDR videos from alternating exposure RGB frames and spike signals.
-      </h2>
-    </div>
-  </div>
-</section>
-
-
-<section class="hero is-light is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-steve">
-          <video poster="" id="steve" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/11月19日 (1).mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-chair-tp">
-          <video poster="" id="chair-tp" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/33_4.mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-coffee">
-          <video poster="" id="coffee" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/11月19日 (2).mp4"
-                    type="video/mp4">
-          </video>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="section">
-  <div class="container is-max-desktop">
-    <!-- Abstract. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <p>
-            Capturing high frame rate and high dynamic range color videos in high-speed scenes with conventional frame-based cameras is very challenging. The increasing frame rate is usually guaranteed by using shorter exposure time so that the captured video is severely interfered by noise. Alternating exposures can alleviate the noise issue but sacrifice frame rate due to involving long-exposure frames. The neuromorphic spiking camera records high-speed scenes of high dynamic range without colors using a completely different sensing mechanism and visual representation. 
-          </p>
-          <p>
-            We introduce a hybrid camera system composed of a spiking and an alternating-exposure RGB camera to capture HFR and HDR scenes with high fidelity. 
-            Our insight is to bring each camera's superiority into full play. The spike frames, with accurate fast motion information encoded, are firstly reconstructed for motion representation, from which the spike-based optical flows guide the recovery of missing temporal information for long-exposure RGB images while retaining their reliable color appearances.  
-            With the strong temporal constraint estimated from spike trains, both missing and distorted colors cross RGB frames are recovered to generate time-consistent and HFR color frames.
-          </p>
-          <p>
-            We collect a new Spike-RGB dataset that contains 300 sequences of synthetic data and 20 groups of real-world data to demonstrate 1000 FPS HDR videos outperforming HDR video reconstruction methods and commercial high-speed cameras.
+    <section class="section results-section" id="results">
+      <div class="container is-max-desktop">
+        <div class="section-heading">
+          <p class="kicker">04 / Results</p>
+          <h2 class="section-title">Sharper color, smoother motion, stronger HDR</h2>
+          <p class="section-lede">
+            Compared with Chen21, a state-of-the-art alternating-exposure HDR method, our framework improves all reported metrics at 60 FPS and preserves strong quality at 1000 FPS.
           </p>
         </div>
-      </div>
-    </div>
-    <!--/ Abstract. -->
 
-    <!-- Paper video. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Video</h2>
-        <div class="publication-video">
-          <iframe src="https://www.youtube.com/embed/b5Ooso-48aI?si=dEQGWiYaMBEZL9rf"
-                  frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        <div class="table-card">
+          <div class="table-scroll">
+            <table class="result-table">
+              <thead>
+                <tr>
+                  <th>Method</th>
+                  <th>PSNR ↑</th>
+                  <th>SSIM ↑</th>
+                  <th>HDR-VDP-2 ↑</th>
+                  <th>HDR-VQM ↓</th>
+                  <th>FPS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Chen21</td><td>18.46</td><td>0.697</td><td>27.34</td><td>0.536</td><td>60</td>
+                </tr>
+                <tr class="highlight-row">
+                  <td>Ours</td><td>30.14</td><td>0.921</td><td>60.14</td><td>0.093</td><td>60</td>
+                </tr>
+                <tr class="highlight-row">
+                  <td>Ours</td><td>24.38</td><td>0.903</td><td>47.79</td><td>0.120</td><td>1000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">Quantitative results on real-synthetic data from Table 2 of the paper. Higher is better for PSNR, SSIM, and HDR-VDP-2; lower is better for HDR-VQM.</p>
+        </div>
+
+        <div class="results-grid">
+          <figure class="figure-card">
+            <img src="./static/images/fig7_compare.jpg" alt="Comparison with Chen21 on real-synthetic data">
+            <figcaption>Figure 7. Visual comparison on real-synthetic data: our method recovers sharper edges and more reliable color in saturated, blurry regions.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="./static/images/fig9_realworld.jpg" alt="Comparison with commercial slow-motion cameras">
+            <figcaption>Figure 9. Real-world comparison with smartphone slow motion and a Phantom camera set to 1000 FPS.</figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section limits-section" id="limitations">
+      <div class="container is-max-desktop">
+        <div class="section-heading">
+          <p class="kicker">05 / Limitations</p>
+          <h2 class="section-title">Where the method still struggles</h2>
+        </div>
+        <div class="limit-grid">
+          <article class="limit-card">
+            <h3>Hardware</h3>
+            <p>A beam splitter simplifies spatial alignment but makes the prototype bulky. A side-by-side design would be more compact but introduces parallax and occlusion.</p>
+          </article>
+          <article class="limit-card">
+            <h3>Sensor resolution</h3>
+            <p>The spiking sensor used here has low spatial resolution, so spike frames must be super-resolved in feature space. Higher-resolution spikes would improve visual quality.</p>
+          </article>
+          <article class="limit-card">
+            <h3>Sim-to-real gap</h3>
+            <p>Real spike noise is more complex than the simulator. The method is currently a post-processing pipeline: 45.7M parameters and about 0.371 s per frame on an RTX 3090.</p>
+          </article>
         </div>
       </div>
-    </div>
-    <!--/ Paper video. -->
-  </div>
-  </section>
+    </section>
 
-
-
-
-  <section class="section">
-  <div class="container is-max-desktop">
-    <!-- Method. -->
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Method</h2>
-        <div class="content has-text-justified">
-          (a) The pipeline of the proposed solution. It contains three steps: Step 1 spike preprocessing, Step 2 RGB frame processing, and Step 3 merging into HFR video. 
-            Given the spike trains, we firstly estimate the optical flow from them as well as reconstruct spike frames. 
-            Secondly, we rectify the uneven brightness with a linear mapping function and use spike-guided deblurring (SG-deblur) to reconstruct sharp color frames. 
-            Finally, we use spike-guided frame interpolation (SG-interpolation) to recover the missing colors during the interval time, and reconstruct time-consistent color frames.
-            (b) and (c) show the detailed pipeline of SG-deblur and SG-interpolation.
-          </p>
+    <section class="section bib-section" id="BibTeX">
+      <div class="container is-max-desktop">
+        <div class="section-heading">
+          <p class="kicker">Citation</p>
+          <h2 class="section-title">BibTeX</h2>
         </div>
-         <p>
-       </div>
-      <div class="column is-3 has-text-centered">
-            <img src="./static/images/pipline.jpg"
-                 class="interpolation-image"
-                 />
-      </div>      
-        
-      </div>
-    </div>
-  </div>
-    <!--/ Method. -->
-  </section>
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-
-
-<section class="section" id="BibTeX">
-  <div class="container is-max-desktop content">
-    <h2 class="title">BibTeX</h2>
-    <pre><code> @inproceedings{chang20231000,
+        <pre class="bib-block"><code>@inproceedings{chang20231000,
   title={1000 {FPS} {HDR} video with a {S}pike-{RGB} hybrid camera},
   author={Chang, Yakun and Zhou, Chu and Hong, Yuchen and Hu, Liwen and Xu, Chao and Huang, Tiejun and Shi, Boxin},
   booktitle={CVPR},
   pages={22180--22190},
   year={2023}
 }</code></pre>
-  </div>
-</section>
-
-
-
- 
-
-<footer class="footer">
-  <div class="container">
-    <div class="content has-text-centered">
-      <a class="icon-link"
-         href="./static/videos/nerfies_paper.pdf">
-        <i class="fas fa-file-pdf"></i>
-      </a>
-      <a class="icon-link" href="https://github.com/keunhong" class="external-link" disabled>
-        <i class="fab fa-github"></i>
-      </a>
-    </div>
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-          <p>
-            This website is licensed under a <a rel="license"
-                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-          <p>
-            The source code of this page is borrowed from <a
-              href="https://github.com/nerfies/nerfies.github.io"> nerfies.
-          </p>
-        </div>
       </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container is-max-desktop footer-inner">
+      <p>Project page for <strong>1000 FPS HDR Video with a Spike-RGB Hybrid Camera</strong>, CVPR 2023.</p>
+      <p class="footer-small">Page layout adapted from the nerfies project template. Content summarized from the CVPR 2023 paper.</p>
     </div>
-  </div>
-</footer>
+  </footer>
 
 </body>
 </html>
